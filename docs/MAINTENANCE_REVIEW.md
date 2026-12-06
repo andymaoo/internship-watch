@@ -1349,3 +1349,40 @@ The November 26 weekly review is still current; dependency proposals, Trexquant,
 MSCI, Atlassian baseline, throughput and incomplete business-source coverage
 remain its review cursor. No new whole-market or employer-by-employer audit is
 claimed. No runtime/configuration/data changes or redeployment were required.
+
+### December 6 Pacific: partial weekly review; management access still unavailable
+
+Read maintenance instructions and the latest acceptance/review evidence first.
+The existing strict-host-key/key-authenticated SSH connection again timed out.
+Group this with `management:ssh-client-ip`; a timeout does not establish a
+worker outage. Live maintenance JSON, source health, completed runs, delivery
+receipts and current restore proof could not be read. No completed production
+review marker was written, no access rule was changed, and no repair was
+deployed. The six business-channel investigation remains pending live access.
+Do not substitute the November 27 acceptance or a downloaded HTML report for
+current production evidence. The previously reported access action is unchanged.
+
+Checked GitHub: main 76f83ce passed CI run 46578089430. Simplify's public
+Summer2027-Internships and New-Grad-Positions repositories remain unarchived,
+canonical names unchanged, default branch `dev`. Their configured
+`.github/scripts/listings.json` paths have fresh commits: internship
+`a0f2f252c5388682af2bf576cf56e12fd5fc6154` at December 6 08:01:53 UTC;
+new-grad `54331c3a65a90605aeaa9a11409a1af187590121` at 06:31:45 UTC.
+This verifies repository/feed metadata, not current ingestion, schema correctness,
+complete Simplify website coverage or notification delivery.
+
+Inspected dependency PR #6's actual diff and passing checks. It proposes Protego
+0.6.2→0.7.0, certifi 2026.7.22→2026.11.20, charset-normalizer 3.5.1→3.5.3 and
+test-only pytest 9.0.2→9.2.0. It supersedes the earlier runtime proposal; no
+dependencies were merged, installed or deployed. Protego changes still need
+explicit robots-policy regression review before acceptance. Actions PRs #1/#2
+remain pending. A connected monitoring-mail search found only a December 1
+monthly report after November 27; absence of matched incident mail does not
+establish current heartbeat health. No email was sent or modified.
+
+Remaining weekly cursor: current host health/restore evidence and source
+cooldowns, official employer/ATS destination changes, feed schema/ingestion,
+dependency compatibility, Trexquant/MSCI and Atlassian baseline tickets, validation
+throughput and incomplete business-company coverage. No all-employer audit was
+performed. Automatic off-host bucket setup remains outstanding; no repeated
+credential request was made. Local evidence is in work/maintenance/dec06-followup.
