@@ -1386,3 +1386,29 @@ dependency compatibility, Trexquant/MSCI and Atlassian baseline tickets, validat
 throughput and incomplete business-company coverage. No all-employer audit was
 performed. Automatic off-host bucket setup remains outstanding; no repeated
 credential request was made. Local evidence is in work/maintenance/dec06-followup.
+
+### December 7 Pacific: independent supervisor failure/recovery; cause unverified
+
+Read the maintenance policy and latest acceptance/review notes. At the 10:22 UTC
+follow-up, existing strict-key SSH again timed out. Keep this under the same
+`management:ssh-client-ip` access ticket; do not infer a worker outage from the
+connection timeout. Current host maintenance/source health, runs, notification
+receipts and restore evidence remain unavailable. No host review marker,
+configuration change, database modification or deployment was performed.
+
+The connected monitoring mailbox provides new independent incident evidence:
+Healthchecks sent a maintenance DOWN email at 05:15:27 UTC December 7, explicitly
+reporting a received failure signal, followed by UP at 05:30:26 UTC with reported
+downtime of fifteen minutes. Those times are December 6, 9:15–9:30 PM Pacific.
+This establishes a reported supervisor failure and recovery, not its underlying
+cause or current health of every worker, source or backup. Retain this as one
+external maintenance-monitor incident pending the host report/logs; do not
+invent a root cause, reset tickets or silence validators. No mail was sent or
+modified. Message identifiers are retained only in private local evidence.
+
+Main 5748c63 passed CI run 47691971901. No new reproducible code defect was
+established without live diagnostics, so no repair was claimed or deployed.
+The December 6 partial weekly review and its remaining cursor still apply.
+The off-host bucket gap is unchanged; no repeat credential request was made.
+Evidence: work/maintenance/dec07-followup. Notify once about this newly observed
+failure/recovery; the already reported management-access action is unchanged.
