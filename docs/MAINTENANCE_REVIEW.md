@@ -1412,3 +1412,28 @@ The December 6 partial weekly review and its remaining cursor still apply.
 The off-host bucket gap is unchanged; no repeat credential request was made.
 Evidence: work/maintenance/dec07-followup. Notify once about this newly observed
 failure/recovery; the already reported management-access action is unchanged.
+
+### December 9 Pacific: recurring independent maintenance failure signals
+
+Read the maintenance policy and latest notes. Existing strict-key SSH again
+timed out; retain `management:ssh-client-ip` and leave live worker/source,
+notification and restore status unverified. Main b0ef284 passed CI 47980328833.
+No runtime/configuration/data changes, host review marker or deployment occurred.
+
+Monitoring-mail evidence adds two recurrences to the existing external
+maintenance-monitor incident group: DOWN at December 8 05:15:23 UTC followed by
+UP at 05:45:32, and DOWN at December 9 05:00:31 UTC followed by UP at 05:30:40.
+Both DOWN emails explicitly report received failure signals; both UP emails
+report thirty minutes nine seconds of downtime. These correspond to December 7
+9:15–9:45 PM and December 8 9:00–9:30 PM Pacific. Together with the previously
+reported December 6 Pacific episode, this is now a three-night recurrence
+pattern. Notify once about that changed pattern, grouped rather than separate
+alerts for each email. The last observed email transition is recovery, not
+proof of current full-system health.
+
+Root cause remains unknown until the private host maintenance report/logs can
+be read. Do not attribute these signals to backup load, a source, Discord,
+SQLite or a worker outage without that evidence. No mail was sent or modified;
+message identifiers are private in work/maintenance/dec09-followup. The
+December 6 partial weekly review cursor and off-host bucket gap remain unchanged;
+no repeated credential or access-change request was issued.
