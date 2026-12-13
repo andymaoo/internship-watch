@@ -1437,3 +1437,35 @@ SQLite or a worker outage without that evidence. No mail was sent or modified;
 message identifiers are private in work/maintenance/dec09-followup. The
 December 6 partial weekly review cursor and off-host bucket gap remain unchanged;
 no repeated credential or access-change request was issued.
+
+### December 13 Pacific: partial weekly review and late supervisor completion
+
+Read maintenance policy and latest acceptance/review notes. Existing strict-key
+SSH again timed out; retain `management:ssh-client-ip`. Live source health,
+completed worker runs, delivery receipts and backup restore evidence remain
+unverified. No host review marker, access change, data change or deployment was
+performed. The six business-channel investigation still needs live records.
+
+Main ee9e1f4 passed CI 49153739729. Dependency PR #7 supersedes #6 and adds
+idna 3.20 to 3.21 to the previously reviewed proposal; its checks pass, but it
+was not merged, installed or deployed. Actions PRs #1/#2 remain pending.
+Simplify internship repository remains canonical/unarchived with default dev;
+configured listings path commits are ca29a62779e775919e819097b685b72559cb5680
+(December 13 21:01:53 UTC) and new-grad
+91e9f837a9e2f90f2c1c896ad22fcdde8c4bb0d4 (14:31:37 UTC). These are metadata
+checks, not proof of current ingestion or complete website coverage.
+
+Independent mail confirms the existing nightly failure-signal/recovery pattern
+on December 11 and 12 UTC. A different monitoring symptom occurred December 13:
+Healthchecks reported a missing success signal after grace at 10:20:35 UTC,
+then UP at 10:30:14, reporting 9 minutes 37 seconds downtime. This establishes
+late supervisor completion/signaling, not a proven worker outage or root cause.
+Group under the existing external maintenance-monitor incident. Mail thread
+results sometimes returned newer messages than requested; only actually returned
+message dates/content are evidence, not the requested IDs. No mail was modified.
+
+Remaining weekly cursor: live host diagnostics and restore proof, official
+employer/ATS destination review, feed schema/ingestion, dependency compatibility,
+Trexquant/MSCI/Atlassian baseline, validation throughput and business coverage.
+No all-employer review is claimed. The known off-host bucket gap is unchanged;
+no repeated credential request. Private evidence: work/maintenance/dec13-followup.
