@@ -1469,3 +1469,25 @@ employer/ATS destination review, feed schema/ingestion, dependency compatibility
 Trexquant/MSCI/Atlassian baseline, validation throughput and business coverage.
 No all-employer review is claimed. The known off-host bucket gap is unchanged;
 no repeated credential request. Private evidence: work/maintenance/dec13-followup.
+
+### December 14 Pacific: missing maintenance success without observed recovery
+
+Read maintenance policy and latest acceptance/review notes. Strict-key SSH again
+timed out under `management:ssh-client-ip`. Current worker/source state, Discord
+receipts and backup restore proof could not be read; no host review marker or
+production change was made. Main 1a497e0 passed CI 49168829981.
+
+Monitoring mail shows further failure/recovery transitions at 05:30:19 and
+05:45:22 UTC December 14. A later DOWN at 10:50:17 UTC explicitly reports a
+missing success signal after grace. At this approximately 23:19 UTC review,
+no subsequent recovery message was found in the matching monitoring-mail search.
+This differs from the previously short recovered episodes and warrants an
+owner notification, grouped under the existing external maintenance-monitor
+incident. It does not prove that job collection or Discord delivery stopped;
+those remain unverified without host evidence. Message/thread results were
+deduplicated using actually returned message IDs/dates. No mail was modified.
+
+No reproducible code defect or safe deployment was established. The December 13
+partial weekly cursor and known off-host bucket gap remain unchanged. Private
+evidence: work/maintenance/dec14-followup. Do not mark the incident recovered
+without subsequent independent or host evidence.
