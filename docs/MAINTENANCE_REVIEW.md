@@ -1491,3 +1491,24 @@ No reproducible code defect or safe deployment was established. The December 13
 partial weekly cursor and known off-host bucket gap remain unchanged. Private
 evidence: work/maintenance/dec14-followup. Do not mark the incident recovered
 without subsequent independent or host evidence.
+
+### December 15 Pacific: independent monitor recovery after prolonged gap
+
+Read maintenance policy and latest review/acceptance notes. Strict-key SSH still
+times out under `management:ssh-client-ip`; live worker/source health, delivery
+receipts and restore proof remain unavailable. Main 6b27e7b passed CI 49530136333.
+No host marker, access/configuration/data changes or deployment occurred.
+
+Healthchecks UP mail at December 15 02:55:34 UTC reports recovery from the
+previously reported missing-success incident after 16 hours 5 minutes. This is
+December 14 6:55 PM Pacific. A subsequent failure signal at 05:00:34 UTC recovered
+at 05:30:32, with reported downtime 29 minutes 59 seconds, matching the existing
+nightly recurrence pattern. Group both in the external maintenance-monitor
+incident history. Notify once about recovery of the prolonged gap; this does
+not establish current worker, source, backup or Discord health or explain the
+cause. Message dates/content refer to actually returned messages, deduplicated;
+no mail was modified. Private evidence: work/maintenance/dec15-followup.
+
+No reproducible code defect was established without host evidence. The partial
+December 13 weekly review cursor and known off-host bucket setup gap remain
+unchanged; no repeat credential request was made.
