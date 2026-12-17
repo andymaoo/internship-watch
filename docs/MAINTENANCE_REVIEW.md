@@ -1512,3 +1512,21 @@ no mail was modified. Private evidence: work/maintenance/dec15-followup.
 No reproducible code defect was established without host evidence. The partial
 December 13 weekly review cursor and known off-host bucket setup gap remain
 unchanged; no repeat credential request was made.
+
+### December 16 Pacific: renewed missing maintenance success
+
+Read policy and latest acceptance/review notes. Strict-key SSH still times out
+under the existing management ticket. Main 5e51516 passed CI 49667835528.
+Healthchecks DOWN mail at December 16 03:20:40 UTC reports missing success after
+grace; no later matching recovery was found at the December 17 05:47 UTC check.
+This is a renewed prolonged gap after the previously reported recovery. Keep
+its history in the existing external maintenance-monitor incident group.
+
+Also attempted the existing authorized Azure portal fallback: the signed-in
+portal shell appeared, but VM detail did not load and the resource read timed
+out after a fresh-tab retry. No VM power state or live worker/source, delivery,
+backup or maintenance report evidence was obtained. Do not infer the cause from
+SSH timeout, portal loading or mail alone. No firewall, host, data, deployment
+or completed-review marker change occurred. Private evidence is in
+work/maintenance/dec16-followup. The partial weekly cursor and off-host bucket
+gap remain unchanged; no repeat credential request was made.
