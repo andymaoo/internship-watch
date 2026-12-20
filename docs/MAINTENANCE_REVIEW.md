@@ -1530,3 +1530,48 @@ SSH timeout, portal loading or mail alone. No firewall, host, data, deployment
 or completed-review marker change occurred. Private evidence is in
 work/maintenance/dec16-followup. The partial weekly cursor and off-host bucket
 gap remain unchanged; no repeat credential request was made.
+
+### December 19 Pacific host observation: access restored; supervisor and backup failures confirmed
+
+Existing strict-key SSH worked again without an access-rule change. Host UTC
+was December 20 06:52, later than the scheduler record; evidence uses the host
+observation time. Captured current production runs, source state, receipts and
+resource/service logs in work/maintenance/dec18-followup. Management access is
+recovered; do not confuse that with maintenance recovery.
+
+Personal runs 24258-24260 and member 7661-7663 completed, degraded due to source
+failures. Personal had 161/213 successful sources; the latest member run had
+143/152 successful with five deferred. Recent member receipts include new-grad
+SWE at December 20 05:49 UTC. Member outbox was empty; personal had one unattempted
+incident pending. Validation due was 4,289 personal and 1,963 member, so no claim
+of stable throughput or complete coverage. Personal runs exceeded five minutes;
+shared locking adds scheduling delay. Existing code release symlinks remain the
+November 26 releases; no runtime update was deployed.
+
+The supervisor report is stale at December 16 02:45 UTC. Journal confirms repeated
+ten-minute systemd timeouts, including every observed recent attempt. A due
+synchronous SQLite quick_check in maintenance.py is a candidate bottleneck,
+not a proven stack-level cause. Keep the integrity check and independent alert
+active; do not just lengthen the timeout without measurement and acceptance.
+Local backup logs confirm ENOSPC during restored member-copy creation on
+December 18-20. Last successful full primary/member/maintenance restore proof
+is December 17 05:36:53 UTC. Root filesystem is 61 GB, 53 GB used, 8 GB available
+outside backup peak; main DB about 7.92 GB and member about 1.60 GB. This is an
+actual peak-storage failure even though idle free space is nonzero. Preserve
+live data and existing backup artifacts; no deletion, spending or retention
+change was performed. Restore capacity or approve a reviewed space-reduction
+strategy before retry/deployment; current recovery verification gates remain.
+Automatic off-host bucket setup is still outstanding; no repeated credentials
+request was made. No completed host review marker was written because maintenance
+remains unhealthy and investigation/repair is incomplete.
+
+The previously blocked six-channel query now succeeded. Saved outbox acknowledgements
+show intern-IB 4 delivered, intern-strategy/business-analysis 3, new-grad-consulting
+5 and new-grad-strategy/business-analysis 4. This refutes universal routing failure.
+No delivered job entries appeared for intern-consulting or new-grad-IB in that
+aggregation. Baseline/qualification/validation and source coverage still need
+per-record review before changing behavior. Preserve dedupe/history and filters.
+Main cf1cf50 CI 49988470429 passed. Monitoring mail also records a scraper failure
+December 19 05:24:49 UTC recovered 05:32:14; its cause is not inferred solely from
+mail. No code defect was safely repaired/deployed on this review. Notify owner
+about confirmed supervisor timeout and backup capacity failure, not every source.
