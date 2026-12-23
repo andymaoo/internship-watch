@@ -1612,3 +1612,30 @@ is claimed. Monitoring mail adds a short scraper failure/recovery December 22
 04:53:43-05:08:26 UTC; no cause inferred from mail, and no mail was modified.
 Private evidence: work/maintenance/dec22-followup. Suppress repeated notifications
 for the already reported supervisor/storage issues while their state is unchanged.
+
+### December 23 Pacific: disk exhausted; new live SQLite I/O failure
+
+Read maintenance policy and latest acceptance/review notes. Main 6fd04ff passed
+CI 51243200923. SSH authenticated, but read-only production inspection failed
+with sqlite3.OperationalError: disk I/O error before current runs/receipts could
+be returned. A bounded follow-up df confirmed root filesystem 61 GB used with
+zero available, 100 percent full. This materially worsens the already reported
+backup-capacity issue; do not claim workers or delivery healthy from yesterday's
+runs. A combined read-only service/kernel inspection timed out after 35 seconds;
+no current service state or corruption diagnosis was established.
+
+Healthchecks mail shows scraper DOWN at December 23 05:09:11 UTC (received a
+failure signal); no later recovery was found in the matching mailbox search.
+This is separate evidence from the disk measurement. Disk exhaustion can explain
+write failures, but the observed I/O exception does not prove database corruption.
+Group storage/backup evidence with the existing storage and local-backup repair
+issues; retain the supervisor timeout issue. Never force job statuses, delete
+SQLite/WAL files, restore stale data or silence checks to clear these incidents.
+
+No deletion, spending, capacity change, runtime deployment or completed-review
+marker was performed. A reviewed space-reclamation action or approved capacity
+increase is required; verify current data and create a verified off-VM snapshot
+before deploying repair code. Existing bucket setup gap remains unchanged;
+no repeated credential request was issued. Private evidence/scripts are under
+work/maintenance/dec23-followup. Notify owner of the newly exhausted disk and
+unverified job delivery, rather than repeating individual source failures.
