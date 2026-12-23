@@ -1575,3 +1575,40 @@ Main cf1cf50 CI 49988470429 passed. Monitoring mail also records a scraper failu
 December 19 05:24:49 UTC recovered 05:32:14; its cause is not inferred solely from
 mail. No code defect was safely repaired/deployed on this review. Notify owner
 about confirmed supervisor timeout and backup capacity failure, not every source.
+
+### December 22 Pacific: partial weekly review with live diagnostics
+
+Read policy and latest acceptance/review notes. Existing SSH succeeded without
+access changes. Personal runs 24823-24825 and member 8491-8493 completed degraded;
+latest source successes were 161/213 personal and 143/152 member (six deferred).
+Both outboxes were empty; recent saved Discord incident/recovery receipts exist.
+This is continuing collection/delivery evidence, not complete source health.
+Validation due was 4,169 personal and 1,983 member. Main ed49571 CI 50910683273
+passed. No code/configuration/database change or deployment occurred.
+
+Existing supervisor timeout remains unresolved: export still dated December 16
+02:45 UTC. Bounded process inspection at December 23 04:01 UTC found its process
+waiting in folio_wait_bit_common after about 4.37 GB physical reads, with the
+primary and repair SQLite files open. This supports an I/O bottleneck hypothesis
+but does not identify a Python stack frame or prove quick_check is the cause.
+Do not disable integrity checks or assume timeout expansion is sufficient.
+Latest local backup attempt December 22 failed ENOSPC copying member data into
+the restore-check directory. Free disk outside backup is 7.4 GB. Preserve existing
+data/artifacts; previously reported storage decision is unchanged. No fresh
+verified off-VM predeployment snapshot exists, so deployment remains gated.
+No completed host review marker was written while this investigation remains
+incomplete. Off-host bucket setup is unchanged; no repeated credential request.
+
+Partial weekly metadata check: configured Simplify internship feed dev/path
+commit b29ee7bae11c3c22b75234f537cf6624992edd11 at December 23 03:32:54 UTC;
+new-grad 64b1f2f2ebfd2ec32f99e881635ccb6c4227950d at 03:01:26 UTC. This checks path
+freshness, not the whole website, current schema or every company's coverage.
+Dependency PR #8 now supersedes prior runtime proposals; Actions #1/#2 remain
+open. No proposals were merged or installed. Remaining cursor: supervisor stack
+and storage repair, current restore proof, official employer/ATS migrations,
+feed schema, dependency compatibility, Trexquant/MSCI/Atlassian baseline,
+validation throughput and business coverage. No comprehensive employer audit
+is claimed. Monitoring mail adds a short scraper failure/recovery December 22
+04:53:43-05:08:26 UTC; no cause inferred from mail, and no mail was modified.
+Private evidence: work/maintenance/dec22-followup. Suppress repeated notifications
+for the already reported supervisor/storage issues while their state is unchanged.
