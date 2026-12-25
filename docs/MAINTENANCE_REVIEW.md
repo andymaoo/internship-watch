@@ -1639,3 +1639,31 @@ before deploying repair code. Existing bucket setup gap remains unchanged;
 no repeated credential request was issued. Private evidence/scripts are under
 work/maintenance/dec23-followup. Notify owner of the newly exhausted disk and
 unverified job delivery, rather than repeating individual source failures.
+
+### December 25 UTC: member service failed; concrete storage recovery option
+
+Read maintenance policy and latest acceptance/review notes. Main 72bba83 passed
+CI 51453381845. Bounded SSH inspection at 09:35 UTC confirms disk still 100%
+full with zero space available. Personal worker process is active, but that alone
+does not establish successful collection/delivery. Member and maintenance units
+are now both failed with exit-code results. A bounded member-journal read did
+not return, so no precise exception or corruption diagnosis is claimed. Avoid
+large integrity scans, repeated restarts or backup copies while disk is full.
+
+Journal usage is 3.2 GB. A concrete emergency option for owner approval is to
+transfer and verify archived system journals off-host, then trim archived journal
+storage to a bounded size. This would reclaim some headroom while retaining
+SQLite/WAL, jobs, outbox history and existing backup artifacts. It does not solve
+long-term database/restore peak capacity, and exact reclaimable archived bytes
+must be checked before action. No journals were removed: destructive log trimming
+needs owner approval under the standing maintenance instructions. No paid
+capacity, firewall or runtime/data changes were performed.
+
+Healthchecks scraper recovered December 25 00:33:03 UTC after reported downtime
+1 day 19 hours, then failed again at 00:39:11 (received failure signal); no later
+recovery was found. Group with existing scraper/storage incident history. No
+full live SQLite inspection, new restore proof or successful production review
+marker was possible. Deployment remains gated by verified off-VM recovery.
+No bucket credential request was repeated. Private evidence is under
+work/maintenance/dec25-followup. Notify about newly confirmed member-unit failure
+and the concrete approval option rather than repeating unchanged source alerts.
