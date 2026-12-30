@@ -1667,3 +1667,30 @@ marker was possible. Deployment remains gated by verified off-VM recovery.
 No bucket credential request was repeated. Private evidence is under
 work/maintenance/dec25-followup. Notify about newly confirmed member-unit failure
 and the concrete approval option rather than repeating unchanged source alerts.
+
+### December 29 Pacific: partial weekly metadata review; recovery action unchanged
+
+Read policy and latest acceptance/review notes. Main eaa724f passed CI 52411839637.
+A bounded SSH host read returned unavailable; no fresh disk, unit, SQLite, source,
+notification-receipt or restore evidence was obtained. Last directly measured
+state remains exhausted disk and failed member/maintenance units from December 25;
+do not claim that it recovered or infer current VM state from access failure.
+No host review marker, cleanup, spending or deployment was performed.
+
+Monitoring mail adds scraper UP at December 27 00:33:09 UTC (reported downtime
+1 day 23 hours), followed by DOWN at 00:39:28 (received failure signal). No later
+recovery was found. This repeats the already reported brief recovery/relapse
+pattern, grouped with existing storage/scraper issues. Do not notify unchanged
+incidents or repeat the pending archive/trim approval or off-host credentials ask.
+No mail was modified. Private evidence: work/maintenance/dec29-followup.
+
+Partial weekly checks: both Simplify repositories remain canonical, unarchived,
+default dev; configured listings path commits are internship
+c5248911fe1788cc262ed377b3782d60a5b20058 at December 30 03:31:56 UTC and new-grad
+aa3ced608d4416277296f9747589f0422a130770 at 04:02:02 UTC. Metadata freshness does
+not prove current ingestion, schema or full website coverage. PRs #8/#2/#1
+remain pending; no dependency merge or install. Remaining cursor: storage
+recovery and verified off-VM snapshot, supervisor bottleneck, current worker/
+source/delivery/restore evidence, official employer/ATS migrations, feed schema,
+dependency compatibility, existing source baseline and business coverage gaps.
+No comprehensive employer review or production repair is claimed.
